@@ -1,0 +1,29 @@
+# NYC TLC Data Scraper Configuration
+
+# Directory to store downloaded files
+data_dir: data
+
+# Scraper settings
+scraper:
+  base_url: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+  timeout: 30
+
+# Downloader settings
+downloader:
+  max_retries: 3
+  timeout: 30
+  chunk_size: 8192
+  verify_ssl: true
+
+# Storage settings
+storage:
+  validate_parquet: true
+  cleanup_missing: true
+
+# Default filters (set to null to download all)
+# Uncomment and modify to filter downloads
+filters:
+  # trip_types: [yellow, green, fhv, fhvhv]
+  # years: [2024, 2025]
+  # months: [01, 02, 03]
+
